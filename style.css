@@ -47,6 +47,8 @@ a:focus-visible { outline: 3px solid #96710f; outline-offset: 4px; }
 .topic-list span { color: var(--link); font-weight: 700; font-size: .84rem; }
 
 .format { border: 1px solid var(--border); border-radius: .75rem; padding: clamp(1.1rem, 3vw, 1.8rem); background: #edf3e9; }
+.format + .format { margin-top: 1rem; }
+.format h2 + p { margin-top: 1rem; }
 .format ul { margin: 1rem 0; padding-left: 1.25rem; }
 .format li + li, .format p + p { margin-top: .45rem; }
 .format p { color: var(--muted); }
